@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Personal personalisation file (contains your project portfolio — do not commit)
+analytical-engine/references/active-projects.md
+
+# Temp / scratch
+.tmp/
+*.tmp
