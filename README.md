@@ -1,6 +1,10 @@
 # analytical-engine
 
-A structured-exploitation skill for [Claude Code](https://claude.com/claude-code) (and other agent runtimes that support Claude Code skills). It provides rigorous, gated convergence on hard problems: classifying the task, selecting strategies, deploying them through verification gates, applying mandatory adversarial stress, and compressing to a tagged, actionable output.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-blueviolet)](https://claude.com/claude-code)
+[![GitHub stars](https://img.shields.io/github/stars/kareem-soliman-ai/analytical-engine?style=social)](https://github.com/kareem-soliman-ai/analytical-engine/stargazers)
+
+A **Claude Code skill** for rigorous, adversarial problem-solving. Given any hard problem — a bug, an optimisation, a decision, a stress test, a validation — it runs a gated six-phase pipeline: classifying the task, selecting from 84 strategies, deploying them through verification gates, applying mandatory adversarial stress, and compressing to an epistemically tagged, actionable output.
 
 It is the convergent counterpart to a divergent-exploration skill. Where exploration opens possibility space, this engine narrows it under adversarial pressure.
 
@@ -93,6 +97,8 @@ This skill names handoff targets by *role* (e.g. "divergent-exploration skill", 
 ## Contributing / forking
 
 Strategy additions, attack-class additions, and new termination criteria are all welcome. Keep new strategies numbered in the `E-` prefix space and ensure they specify the four schema fields (Signature, Produces, Best on, Trace signature).
+
+If you hit unexpected behaviour, [open an issue](https://github.com/kareem-soliman-ai/analytical-engine/issues) — include the problem type and which phase broke down.
 
 ## License
 
